@@ -11,23 +11,23 @@ Novak Djokovic      SRB                 7                   ['2011', '2014', '20
 Björn Borg          SWE                 5                   ['1976', '1977', '1978', '1979', '1980']
 John McEnroe        USA                 3                   ['1981', '1983', '1984']
 Boris Becker        FRG                 3                   ['1985', '1986', '1989']
-John Newcombe       AUS                 2                   ['1970', '1971']    
-Andy Murray         GBR                 2                   ['2013', '2016']    
-Carlos Alcaraz      ESP                 2                   ['2023', '2024']    
-Rafael Nadal        ESP                 2                   ['2008', '2010']    
-Rod Laver           AUS                 2                   ['1968', '1969']    
 Stefan Edberg       SWE                 2                   ['1988', '1990']    
 Jimmy Connors       USA                 2                   ['1974', '1982']    
-Stan Smith          USA                 1                   ['1972']            
-Richard Krajicek    NED                 1                   ['1996']            
-                    No competition (due to COVID-19 pandemic)1                   ['2020']            
-Pat Cash            AUS                 1                   ['1987']            
-Lleyton Hewitt      AUS                 1                   ['2002']            
-Jan Kodeš           TCH                 1                   ['1973']            
+Carlos Alcaraz      ESP                 2                   ['2023', '2024']    
+Andy Murray         GBR                 2                   ['2013', '2016']    
+Rafael Nadal        ESP                 2                   ['2008', '2010']    
+Rod Laver           AUS                 2                   ['1968', '1969']    
+John Newcombe       AUS                 2                   ['1970', '1971']    
+                    No competition      1                   ['2020']            
 Arthur Ashe         USA                 1                   ['1975']            
-Michael Stich       GER                 1                   ['1991']            
-Andre Agassi        USA                 1                   ['1992']            
 Goran Ivanišević    CRO                 1                   ['2001']            
+Pat Cash            AUS                 1                   ['1987']            
+Richard Krajicek    NED                 1                   ['1996']            
+Jan Kodeš           TCH                 1                   ['1973']            
+Andre Agassi        USA                 1                   ['1992']            
+Stan Smith          USA                 1                   ['1972']            
+Michael Stich       GER                 1                   ['1991']            
+Lleyton Hewitt      AUS                 1                   ['2002']            
 Reporting for French Open
 Total Winners : 57
 Unique Winners : 28
@@ -35,54 +35,54 @@ The results are sorted in a player centric manner
 Name                Country             Times Won           Years Won           
 Rafael Nadal        ESP                 14                  ['2005', '2006', '2007', '2008', '2010', '2011', '2012', '2013', '2014', '2017', '2018', '2019', '2020', '2022']
 Björn Borg          SWE                 6                   ['1974', '1975', '1978', '1979', '1980', '1981']
-Gustavo Kuerten     BRA                 3                   ['1997', '2000', '2001']
-Ivan Lendl          TCH                 3                   ['1984', '1986', '1987']
 Mats Wilander       SWE                 3                   ['1982', '1985', '1988']
+Ivan Lendl          TCH                 3                   ['1984', '1986', '1987']
+Gustavo Kuerten     BRA                 3                   ['1997', '2000', '2001']
 Novak Djokovic      SRB                 3                   ['2016', '2021', '2023']
+Jan Kodeš           TCH                 2                   ['1970', '1971']    
 Sergi Bruguera      ESP                 2                   ['1993', '1994']    
 Jim Courier         USA                 2                   ['1991', '1992']    
-Jan Kodeš           TCH                 2                   ['1970', '1971']    
-Andrés Gómez        ECU                 1                   ['1990']            
-Juan Carlos Ferrero ESP                 1                   ['2003']            
-Carlos Alcaraz      ESP                 1                   ['2024']            
-Ken Rosewall        AUS                 1                   ['1968']            
-Rod Laver           AUS                 1                   ['1969']            
-Yannick Noah        FRA                 1                   ['1983']            
-Thomas Muster       AUT                 1                   ['1995']            
-Ilie Năstase        ROU                 1                   ['1973']            
-Yevgeny Kafelnikov  RUS                 1                   ['1996']            
-Carlos Moyá         ESP                 1                   ['1998']            
-Michael Chang       USA                 1                   ['1989']            
-Albert Costa        ESP                 1                   ['2002']            
 Andrés Gimeno       ESP                 1                   ['1972']            
-Guillermo Vilas     ARG                 1                   ['1977']            
+Michael Chang       USA                 1                   ['1989']            
+Thomas Muster       AUT                 1                   ['1995']            
+Ken Rosewall        AUS                 1                   ['1968']            
+Yannick Noah        FRA                 1                   ['1983']            
 Adriano Panatta     ITA                 1                   ['1976']            
-Gastón Gaudio       ARG                 1                   ['2004']            
 Stan Wawrinka       SUI                 1                   ['2015']            
+Carlos Alcaraz      ESP                 1                   ['2024']            
+Yevgeny Kafelnikov  RUS                 1                   ['1996']            
 Andre Agassi        USA                 1                   ['1999']            
+Juan Carlos Ferrero ESP                 1                   ['2003']            
 Roger Federer       SUI                 1                   ['2009']            
+Carlos Moyá         ESP                 1                   ['1998']            
+Rod Laver           AUS                 1                   ['1969']            
+Gastón Gaudio       ARG                 1                   ['2004']            
+Ilie Năstase        ROU                 1                   ['1973']            
+Albert Costa        ESP                 1                   ['2002']            
+Andrés Gómez        ECU                 1                   ['1990']            
+Guillermo Vilas     ARG                 1                   ['1977']            
 ----------------------------------------
 COMPARATIVE ANALYSIS
 ----------------------------------------
 Winners (Either/Or): 43
 These are: 
-John Newcombe , Stan Smith , Richard Krajicek ,  , Andrés Gómez , Juan Carlos Ferrero , Andy Murray , John McEnroe , Pat Cash , Carlos Alcaraz , Ken Rosewall , Gustavo Kuerten , Sergi Bruguera , Rafael Nadal , Rod Laver , Stefan Edberg , Yannick Noah , Thomas Muster , Ilie Năstase , Jimmy Connors , Yevgeny Kafelnikov , Boris Becker , Carlos Moyá , Michael Chang , Albert Costa , Andrés Gimeno , Guillermo Vilas , Lleyton Hewitt , Jim Courier , Pete Sampras , Jan Kodeš , Arthur Ashe , Michael Stich , Adriano Panatta , Ivan Lendl , Gastón Gaudio , Stan Wawrinka , Andre Agassi , Mats Wilander , Roger Federer , Björn Borg , Goran Ivanišević , Novak Djokovic , 
+ , Björn Borg , Arthur Ashe , Andrés Gimeno , Stefan Edberg , Michael Chang , Goran Ivanišević , Pat Cash , Thomas Muster , Richard Krajicek , Ken Rosewall , Yannick Noah , Adriano Panatta , Pete Sampras , Jan Kodeš , Jimmy Connors , Carlos Alcaraz , Stan Wawrinka , Andre Agassi , Yevgeny Kafelnikov , Mats Wilander , Andy Murray , Juan Carlos Ferrero , Roger Federer , John McEnroe , Stan Smith , Rafael Nadal , Michael Stich , Carlos Moyá , Ivan Lendl , Rod Laver , Lleyton Hewitt , Boris Becker , Gastón Gaudio , Ilie Năstase , John Newcombe , Gustavo Kuerten , Sergi Bruguera , Albert Costa , Novak Djokovic , Andrés Gómez , Jim Courier , Guillermo Vilas , 
 
 Winners (Both): 8
 These are: 
-Rod Laver , Andre Agassi , Roger Federer , Jan Kodeš , Carlos Alcaraz , Björn Borg , Novak Djokovic , Rafael Nadal , 
+Jan Kodeš , Björn Borg , Carlos Alcaraz , Andre Agassi , Rafael Nadal , Roger Federer , Novak Djokovic , Rod Laver , 
 
 Winners (Only 1, not both): 35
 These are: 
- , Stan Smith , Andrés Gómez , Andy Murray , Sergi Bruguera , Yannick Noah , Thomas Muster , Ilie Năstase , Jimmy Connors , Carlos Moyá , Michael Chang , Andrés Gimeno , Guillermo Vilas , Lleyton Hewitt , Pete Sampras , Arthur Ashe , Adriano Panatta , Juan Carlos Ferrero , John Newcombe , Richard Krajicek , John McEnroe , Pat Cash , Ken Rosewall , Gustavo Kuerten , Stefan Edberg , Yevgeny Kafelnikov , Boris Becker , Albert Costa , Jim Courier , Michael Stich , Ivan Lendl , Gastón Gaudio , Stan Wawrinka , Mats Wilander , Goran Ivanišević , 
+ , Arthur Ashe , Goran Ivanišević , Thomas Muster , Richard Krajicek , Adriano Panatta , Pete Sampras , Stan Wawrinka , Jimmy Connors , Yevgeny Kafelnikov , Mats Wilander , Andy Murray , Juan Carlos Ferrero , Stan Smith , Michael Stich , Carlos Moyá , Lleyton Hewitt , Boris Becker , John Newcombe , Guillermo Vilas , Andrés Gimeno , Michael Chang , Stefan Edberg , Pat Cash , Ken Rosewall , Yannick Noah , John McEnroe , Ivan Lendl , Gastón Gaudio , Ilie Năstase , Gustavo Kuerten , Sergi Bruguera , Albert Costa , Andrés Gómez , Jim Courier , 
 
 Winners (Only Wimbledon, not French Open): 15
 These are: 
-John Newcombe , Stan Smith , Richard Krajicek ,  , Stefan Edberg , Lleyton Hewitt , Andy Murray , Pete Sampras , John McEnroe , Pat Cash , Arthur Ashe , Jimmy Connors , Goran Ivanišević , Michael Stich , Boris Becker , 
+ , Pete Sampras , John McEnroe , Lleyton Hewitt , Stan Smith , Jimmy Connors , Boris Becker , Arthur Ashe , Stefan Edberg , Goran Ivanišević , Pat Cash , John Newcombe , Richard Krajicek , Andy Murray , Michael Stich , 
 
 Winners (Only French Open, not Wimbledon): 20
 These are: 
-Andrés Gómez , Ken Rosewall , Sergi Bruguera , Gustavo Kuerten , Yannick Noah , Thomas Muster , Ilie Năstase , Yevgeny Kafelnikov , Carlos Moyá , Michael Chang , Albert Costa , Andrés Gimeno , Guillermo Vilas , Jim Courier , Adriano Panatta , Ivan Lendl , Gastón Gaudio , Stan Wawrinka , Mats Wilander , Juan Carlos Ferrero , 
+Andrés Gimeno , Michael Chang , Thomas Muster , Ken Rosewall , Yannick Noah , Adriano Panatta , Stan Wawrinka , Yevgeny Kafelnikov , Mats Wilander , Juan Carlos Ferrero , Carlos Moyá , Ivan Lendl , Gastón Gaudio , Ilie Năstase , Gustavo Kuerten , Sergi Bruguera , Albert Costa , Andrés Gómez , Jim Courier , Guillermo Vilas , 
 
 1960s: 2 tournaments
 1970s: 10 tournaments
@@ -121,7 +121,9 @@ TCH: 1 titles
 GER: 1 titles
 NED: 1 titles
 CRO: 1 titles
-No competition (due to COVID-19 pandemic): 1 titles
+No competition : 1 titles
+
+The most dominant country in Wimbledon is USA with 15 titles.
 
 ESP: 21 titles
 SWE: 9 titles
@@ -138,6 +140,8 @@ FRA: 1 titles
 ECU: 1 titles
 AUT: 1 titles
 RUS: 1 titles
+
+The most dominant country in French Open is ESP with 21 titles.
 
 Björn Borg holds the record with 5 consecutive titles in Wimbledon !
 
