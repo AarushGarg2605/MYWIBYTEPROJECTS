@@ -3,11 +3,10 @@ import random
 
 # Game of Connect 4 
 antic4 = True
-type = turtle.turtle()
-type.penup()
-type.ht()
-type.goto(-450,300)
-type.write('A' font=('Courier',48,'bold'))
+
+
+
+
 
 screen = turtle.Screen()
 screen.setup(800,700)
@@ -15,12 +14,19 @@ screen.setworldcoordinates(-500,-500,500,500)
 screen.title("Connect 4")
 turtle.speed(0)
 turtle.hideturtle()
-screen.tracer(0,0) # -- Immediate draw and update
+screen.tracer(0,0)
 t = turtle.Turtle()
 ti= turtle.Turtle()
 t.up()
 ti.up()
-#score.hideturtle()
+if antic4:
+  type = turtle.Turtle()
+  type.penup()
+  type.ht()
+  type.goto(-450,300)
+  type.write("A" ,font=('Courier',48,'bold'))
+
+screen.update()
 import random
 
 
@@ -71,6 +77,8 @@ def draw_winner(value,dirn,r_idx,c_idx):
  screen.update()
 
 
+
+
 def draw_circle(x, y, r, fillcolor):
   # Draw a circle at (x, y), radius r and fill color 
   t.goto(x, y)
@@ -86,7 +94,16 @@ board = []
 nRows = 6
 nCols = 7
 
+
 board = [[0 for i in range(nCols)] for j in range(nRows)]
+def alldone():
+  answer = False
+  for kk in range(nRows):
+    if 0 in board[kk]:
+      break
+    else:
+      answer = True
+  return answer
 
 def draw_board():
   draw_rectangle()
@@ -267,10 +284,19 @@ def play(x, y):
     # Check for winner and accordingly decide whether next player or game over
     if checkwinner(1):
       gameOver = True
-     
-      print("Game Over Player Wins! ")
-      write_winner(1)
+      if antic4:
+        print("Game Over Computer Wins! ")
+        write_winner(2)
       
+      else:
+        print("Game Over Player Wins! ")
+        write_winner(1)
+
+    elif alldone():
+      if antic4:
+          gameOver = True
+          print("Game Over Player Wins! ")
+          write_winner(1)
     else:   
       turn = 2
   
@@ -301,21 +327,23 @@ def display_board():
 
 def playc():
   global turn, gameOver
-  # Find which columns are available
-  # Consider all the columns
+  
   cols_avail = find_open_cols()
-  #print(cols_avail)
-  # Pick up a random column from those that are open
   if len(cols_avail) > 0:
     col = random.choice(cols_avail)
     available_row = lowest_row(col)
     board[available_row][col] = 2  
   
   draw_board()
-  # Check for winner and accordingly decide whether next player or game over
+  
   if checkwinner(2):
     gameOver = True
     write_winner(2)
+  elif alldone():
+    if antic4:
+     print("Game Over Player Wins! ")
+     write_winner(1)
+    
   else:
     turn = 1
 
